@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Weather Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-900 text-slate-100 font-sans min-h-screen flex items-center justify-center p-4">
+
+    <main class="w-full max-w-md bg-slate-800 p-6 rounded-2xl border border-slate-700 shadow-lg">
+        <h1 class="text-2xl font-bold mb-1">Live Weather Fetcher</h1>
+        <p class="text-sm text-slate-400 mb-5">Powered by Open-Meteo Public JSON API</p>
+
+        <!-- City Selector & Fetch Button -->
+        <div class="flex gap-2 mb-6">
+            <select id="city-select" class="flex-1 bg-slate-700 text-white px-3 py-2.5 rounded-lg border border-slate-600 focus:outline-none focus:border-blue-400">
+                <option value="17.3850,78.4867,Hyderabad">Hyderabad, India</option>
+                <option value="36.8508,-76.2859,Norfolk">Norfolk, Virginia</option>
+                <option value="47.6062,-122.3321,Seattle">Seattle, Washington</option>
+                <option value="51.5072,-0.1276,London">London, UK</option>
+                <option value="35.6762,139.6503,Tokyo">Tokyo, Japan</option>
+            </select>
+            <button id="fetch-btn" class="bg-blue-600 hover:bg-blue-500 text-white font-semibold px-4 py-2.5 rounded-lg transition">
+                Refresh
+            </button>
+        </div>
+
+        <!-- Status Message (Loading / Error) -->
+        <p id="status-msg" class="text-sm text-blue-400 mb-4 hidden"></p>
+
+        <!-- Rendered Weather Card -->
+        <div id="weather-card" class="bg-slate-900/70 p-5 rounded-xl border border-slate-700 space-y-4">
+            <div class="flex justify-between items-center">
+                <div>
+                    <h2 id="city-name" class="text-xl font-bold text-white">--</h2>
+                    <p id="updated-time" class="text-xs text-slate-400">Updated: --</p>
+                </div>
+                <span id="temp-display" class="text-4xl font-extrabold text-blue-400">--°C</span>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3 pt-3 border-t border-slate-700 text-sm">
+                <div class="bg-slate-800 p-3 rounded-lg">
+                    <p class="text-slate-400">Wind Speed</p>
+                    <p id="wind-display" class="text-lg font-semibold text-white mt-0.5">-- km/h</p>
+                </div>
+                <div class="bg-slate-800 p-3 rounded-lg">
+                    <p class="text-slate-400">Humidity</p>
+                    <p id="humidity-display" class="text-lg font-semibold text-white mt-0.5">--%</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="weather.js"></script>
+</body>
+</html>

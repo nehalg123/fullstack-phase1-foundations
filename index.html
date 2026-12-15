@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nehal Gundawar | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body id="page-body" class="bg-slate-50 text-slate-900 font-sans transition">
+
+    <!-- 1. NAVBAR with Dark Mode Toggle Button -->
+    <header class="flex justify-between items-center px-8 py-4 bg-slate-900 text-white">
+        <span class="text-xl font-bold">Nehal Gundawar</span>
+        <nav class="flex items-center gap-6 text-slate-300">
+            <a href="#about" class="hover:text-white transition">About</a>
+            <a href="#projects" class="hover:text-white transition">Projects</a>
+            <button id="theme-btn" class="bg-slate-700 hover:bg-slate-600 text-white text-sm px-3 py-1.5 rounded-lg transition">
+                Dark Mode
+            </button>
+        </nav>
+    </header>
+
+    <!-- 2. HERO SECTION with Interactive Status Button -->
+    <section id="about" class="max-w-3xl mx-auto mt-10 p-8 bg-white rounded-xl border border-slate-200 shadow-sm text-center">
+        <h1 class="text-3xl font-bold text-slate-900 mb-3">
+            Full-Stack Java & React Developer
+        </h1>
+        <p id="status-text" class="text-slate-600 text-lg mb-6">
+            Building clean Spring Boot APIs and responsive interfaces with Tailwind CSS.
+        </p>
+        <button id="hire-btn" class="bg-blue-600 hover:bg-blue-700 text-white font-semibold px-6 py-3 rounded-lg transition">
+            Check Availability
+        </button>
+    </section>
+
+    <!-- 3. RESPONSIVE PROJECT CARDS -->
+    <section id="projects" class="max-w-3xl mx-auto mt-8 mb-12 px-4 grid grid-cols-1 md:grid-cols-2 gap-6">
+        <article class="bg-white text-slate-900 p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md hover:border-blue-300 transition">
+            <h2 class="text-xl font-bold mb-2">Java Banking OOP App</h2>
+            <p class="text-slate-600">Built using Classes, Encapsulation, Inheritance, and Interfaces in Java 21.</p>
+        </article>
+
+        <article class="bg-white text-slate-900 p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md hover:border-blue-300 transition">
+            <h2 class="text-xl font-bold mb-2">Tailwind & JS Portfolio</h2>
+            <p class="text-slate-600">Interactive UI powered by ES6+ JavaScript DOM manipulation and Tailwind CSS.</p>
+        </article>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
